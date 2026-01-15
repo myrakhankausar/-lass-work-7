@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+  </head>
+  <body class="bg-slate-200">
+    <div class="bid flex flex-col gap-10">
+      <div
+        class="line1 flex justify-between bg-white rounded-md w-[1200px] h-[50px] ml-32 mt-7"
+      >
+        <img
+          class="w-[150px] h-[70px] ml-3 pb-5"
+          src="assets/images/logo.svg"
+        />
+        <img
+          class="w-[35px] h-[35px] pr-3 pt-3"
+          src="assets/images/icon-moon.svg"
+        />
+      </div>
+      <div class="secondl flex justify-between pl-32 pr-52">
+        <h1 class="text-black text-2xl font-bold">Extensions List</h1>
+        <div class="butto flex gap-3">
+          <button
+            class="w-[50px] h-[30px] bg-amber-700 text-white text-center rounded-[30px] hover:bg-white hover:text-amber-700"
+          >
+            All
+          </button>
+          <button
+            class="w-[90px] h-[30px] bg-amber-700 text-white text-center rounded-[30px] hover:bg-white hover:text-amber-700"
+          >
+            Active
+          </button>
+          <button
+            class="w-[90px] h-[30px] bg-amber-700 text-white text-center rounded-[30px] hover:bg-white hover:text-amber-700"
+          >
+            Inactive
+          </button>
+        </div>
+      </div>
+      <div class="container grid grid-cols-3 gap-3 pl-32 pr-52">
+        <div class="box1 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-devlens.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">DevLens</h1>
+              <p>
+                Quickly inspect page layouts and visualize element boundaries.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-263 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box2 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-style-spy.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">StyleSpy</h1>
+              <p>Instantly analyze and copy CSS from any webpage element.</p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-161 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box3 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-speed-boost.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">SpeedBoost</h1>
+              <p>
+                Optimizes browser resource usage to accelerate page loading.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-60 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+
+        <div class="box4 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-json-wizard.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">JSONWizard</h1>
+              <p>
+                JSONWizard Formats, validates, and prettifies JSON responses
+                in-browser.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-6"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-8 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-263 rounded-[50px] mt-8"
+            ></div>
+          </div>
+        </div>
+        <div class="box5 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-tab-master-pro.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">TabMaster Pro</h1>
+              <p>Organizes browser tabs into groups and sessions.</p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-12"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-161 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+
+        <div class="box6 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-viewport-buddy.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">ViewportBuddy</h1>
+              <p>
+                Simulates various screen resolutions directly within the
+                browser.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-12"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-61 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box7 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-markup-notes.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">Markup Notes</h1>
+              <p>
+                Enables annotation and notes directly onto webpages for
+                collaborative debugging.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-6"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-8 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-263 rounded-[50px] mt-8"
+            ></div>
+          </div>
+        </div>
+        <div class="box8 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-grid-guides.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">GridGuides</h1>
+              <p>
+                Overlay customizable grids and alignment guides on any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-161 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box9 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-palette-picker.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">Palette Picker</h1>
+              <p>Instantly extracts color palettes from any webpage.</p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-61 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box10 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-link-checker.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">LinkChecker</h1>
+              <p>Scans and highlights broken links on any page.</p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-263 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box11 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-dom-snapshot.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">DOM Snapshot</h1>
+              <p>Capture and export DOM structures quickly.</p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-161 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+        <div class="box12 bg-white w-[370px] h-[185px]">
+          <div class="row flex flex-row gap-3">
+            <img
+              class="w-[80px] h-[80px] pl-5 pt-5"
+              src="assets/images/logo-console-plus.svg"
+            />
+            <div class="column flex flex-col gap-1 pr-5 pt-5">
+              <h1 class="font-bold">ConsolePlus</h1>
+              <p>
+                Enhanced developer console with advanced filtering and logging.
+              </p>
+            </div>
+          </div>
+          <div class="but flex justify-between">
+            <button
+              class="bg-amber-800 text-white w-[90px] h-[30px] rounded-[30px] hover:bg-slate-200 hover:text-amber-800 ml-5 mt-10"
+            >
+              Remove
+            </button>
+            <div
+              class="m w-[40px] h-[20px] relative bg-amber-800 rounded-[50px] mt-12 right-3"
+            ></div>
+            <div
+              class="n w-[20px] h-[20px] bg-black absolute right-61 rounded-[50px] mt-12"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
